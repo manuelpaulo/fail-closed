@@ -1,0 +1,21 @@
+{
+  "name": "fail-closed",
+  "version": "0.1.0",
+  "description": "Make Claude Code security hooks block when they break. A wrapper turns a gate's crash, timeout or malformed output into an explicit deny, and an audit checks the gates you have configured. Implements the failure semantics of arXiv:2612.16477.",
+  "author": {
+    "name": "manuelpaulo"
+  },
+  "homepage": "https://github.com/manuelpaulo/fail-closed",
+  "repository": "https://github.com/manuelpaulo/fail-closed",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "hooks",
+    "security",
+    "guardrails",
+    "ai-safety",
+    "coding-agents",
+    "agent-skills"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

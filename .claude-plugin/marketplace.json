@@ -1,0 +1,14 @@
+{
+  "name": "fail-closed",
+  "owner": {
+    "name": "manuelpaulo"
+  },
+  "description": "Security hooks that block when they break (arXiv:2612.16477).",
+  "plugins": [
+    {
+      "name": "fail-closed",
+      "source": "./",
+      "description": "Fail-closed wrapper and audit for hooks."
+    }
+  ]
+}

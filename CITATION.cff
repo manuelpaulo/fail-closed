@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper it implements."
+title: "fail-closed"
+authors:
+  - name: "manuelpaulo"
+repository-code: "https://github.com/manuelpaulo/fail-closed"
+license: MIT
+preferred-citation:
+  type: article
+  title: "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents"
+  authors:
+    - family-names: Xiao
+      given-names: Xinhua
+  journal: "arXiv preprint arXiv:2612.16477"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.16477"
