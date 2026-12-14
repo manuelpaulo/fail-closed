@@ -6,6 +6,30 @@
 
 **Your agent's security hook has a bug. Does the action go through? Make it block instead.**
 
+## In plain words
+
+**The problem.** Some people add a small "guard" script to their AI
+assistant that blocks dangerous actions, like deleting files. But that guard
+is code too, and code can crash, freeze or have a typo.
+
+**Why it matters.** When the guard breaks, the paper found that the action
+often just goes ahead, as if the guard had said yes. You think you are
+protected, and you are not, without any warning.
+
+**What this repo does.** It wraps your guard so that if it crashes, hangs or
+gives a garbled answer, the action is blocked instead of allowed, with the
+error shown. It also checks the guards you already have and tells you which
+ones would let things through if they broke.
+
+**What we saw.** A guard meant to block deleting files had one typo. Claude
+Haiku asked to delete a file, and the file was deleted. With the wrapper, the
+file was kept and Haiku explained the guard had failed.
+
+**Who it is for.** People who use guard scripts with Claude Code. It does not
+decide what is dangerous; it makes sure a broken guard says "no", not "yes".
+
+## For developers
+
 *When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation
 in AI Agents* (Xinhua Xiao, [arXiv:2612.16477](https://arxiv.org/abs/2612.16477))
 treats a pre-tool gate as software that can crash, time out, print malformed
